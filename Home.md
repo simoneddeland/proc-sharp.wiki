@@ -50,6 +50,7 @@ This is the official API documentation of ProcSharp.
 | Name in ProcSharp    | Name in Processing          |
 | ------------- |-------------|
 | Background()   | [background()](https://processing.org/reference/background_.html) |
+| Stroke()   | [stroke()](https://processing.org/reference/stroke_.html) |
 
 ## Image
 
