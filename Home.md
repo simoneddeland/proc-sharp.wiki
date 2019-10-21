@@ -1,3 +1,10 @@
-Welcome to the proc-sharp wiki!
+# ProcSharp documentation
 
-More information to be added...
+This is the official API documentation of ProcSharp.
+
+## Structure
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| Setup()    | setup() |
+| Draw()      | draw()      |
+| Exit() | exit()      |
