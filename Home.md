@@ -28,7 +28,6 @@ This is the official API documentation of ProcSharp.
 | MouseClicked()      | [mouseClicked()](https://processing.org/reference/mouseClicked_.html)      |
 | MouseDragged() | [mouseDragged()](https://processing.org/reference/mouseDragged_.html)      |
 | MouseMoved()   | [mouseMoved()](https://processing.org/reference/mouseMoved_.html) |
-| MouseClicked()      | [mouseClicked()](https://processing.org/reference/mouseClicked_.html)      |
 | MousePressed() | [mousePressed()](https://processing.org/reference/mousePressed_.html)      |
 | MouseIsPressed   | [MousePressed](https://processing.org/reference/mousePressed.html) |
 | MouseReleased()      | [mouseReleased()](https://processing.org/reference/mouseReleased_.html)      |
