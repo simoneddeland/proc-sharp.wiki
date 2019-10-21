@@ -44,3 +44,32 @@ This is the official API documentation of ProcSharp.
 | KeyPressed()      | [keyPressed()](https://processing.org/reference/keyPressed_.html)      |
 | **KeyIsPressed** | [keyPressed](https://processing.org/reference/keyPressed.html)      |
 | KeyReleased()   | [keyReleased()](https://processing.org/reference/keyReleased_.html) |
+
+## Color
+### Setting
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| Background()   | [background()](https://processing.org/reference/background_.html) |
+
+## Image
+
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| PImage   | [PImage)](https://processing.org/reference/PImage.html) |
+
+### Loading & Displaying
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| Image()   | [image()](https://processing.org/reference/image_.html) |
+| LoadImage()   | [loadImage()](https://processing.org/reference/loadImage_.html) |
+
+## Math
+### Random
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| Noise() | [noise()](https://processing.org/reference/noise_.html) |
+| NoiseDetail()      | [noiseDetail()](hhttps://processing.org/reference/noiseDetail_.html)      |
+| NoiseSeed() | [noiseSeed()](https://processing.org/reference/noiseSeed_.html)      |
+| Random()   | [random()](https://processing.org/reference/random_.html) |
+| RandomGaussian() | [randomGaussian()](https://processing.org/reference/randomGaussian_.html)      |
+| RandomSeed()   | [randomSeed()](https://processing.org/reference/randomSeed_.html) |
