@@ -29,7 +29,7 @@ This is the official API documentation of ProcSharp.
 | MouseDragged() | [mouseDragged()](https://processing.org/reference/mouseDragged_.html)      |
 | MouseMoved()   | [mouseMoved()](https://processing.org/reference/mouseMoved_.html) |
 | MousePressed() | [mousePressed()](https://processing.org/reference/mousePressed_.html)      |
-| MouseIsPressed   | [MousePressed](https://processing.org/reference/mousePressed.html) |
+| **MouseIsPressed**   | [MousePressed](https://processing.org/reference/mousePressed.html) |
 | MouseReleased()      | [mouseReleased()](https://processing.org/reference/mouseReleased_.html)      |
 | MouseWheel() | [mouseWheel()](https://processing.org/reference/mouseWheel_.html)      |
 | MouseX | [mouseX](https://processing.org/reference/mouseX.html)      |
@@ -37,3 +37,10 @@ This is the official API documentation of ProcSharp.
 | PMouseX      | [pmouseX](https://processing.org/reference/pmouseX.html)      |
 | PMouseY | [pmouseY)](https://processing.org/reference/pmouseY.html)      |
 
+### Keyboard
+| Name in ProcSharp    | Name in Processing          |
+| ------------- |-------------|
+| Key   | [key](https://processing.org/reference/key.html) |
+| KeyPressed()      | [keyPressed()](https://processing.org/reference/keyPressed_.html)      |
+| **KeyIsPressed** | [keyPressed](https://processing.org/reference/keyPressed.html)      |
+| KeyReleased()   | [keyReleased()](https://processing.org/reference/keyReleased_.html) |
